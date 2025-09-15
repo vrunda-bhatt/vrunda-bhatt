@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I’m Vrunda Bhatt
 
-<!--
-**vrunda-bhatt/vrunda-bhatt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech CSE student interested in AI & ML, Python, and building small projects.
 
-Here are some ideas to get you started:
+### I’m currently working on
+- [face-recognition-attendance] — attendance system using OpenCV & KNN
+- [AI powered insider threat detection system in enterprise systems] — using tensorflow & ML
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills
+Python · OpenCV · NumPy · Machine Learning · Tensorflow · SQL
+
+### 📫 How to reach me
+- Email: vrundabhatt731@gmail.com
+- LinkedIn: www.linkedin.com/in/vrunda-bhatt-7478b9342
