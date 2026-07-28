@@ -1,6 +1,6 @@
 # Hi, I’m Vrunda Bhatt
 
-I'm a B.Tech CSE graduate interested in AI & ML, Python, and building small projects.
+I'm a B.Tech CSE graduate interested in AI & ML, Python, data science and developing real-world projects.
 
 ### 💻 Skills
 Python · OpenCV · NumPy · Machine Learning · Tensorflow · SQL · PyTorch · Scikit Learn · NLP
