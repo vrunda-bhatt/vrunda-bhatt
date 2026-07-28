@@ -1,13 +1,9 @@
 # Hi, I’m Vrunda Bhatt
 
-I'm a B.Tech CSE student interested in AI & ML, Python, and building small projects.
-
-### I’m currently working on
-- [face-recognition-attendance] — attendance system using OpenCV & KNN
-- [AI powered insider threat detection system in enterprise systems] — using tensorflow & ML
+I'm a B.Tech CSE graduate interested in AI & ML, Python, and building small projects.
 
 ### 💻 Skills
-Python · OpenCV · NumPy · Machine Learning · Tensorflow · SQL
+Python · OpenCV · NumPy · Machine Learning · Tensorflow · SQL · PyTorch · Scikit Learn · NLP
 
 ### 📫 How to reach me
 - Email: vrundabhatt731@gmail.com
